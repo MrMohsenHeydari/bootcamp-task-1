@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First-Task-Of-Web</title>
+    <link rel="stylesheet" href="./css/font.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <section class="container block">
+      <div class="dashboard">
+        <div class="dashboard-account">
+          <div class="account-profile">
+            <div class="profile-user">
+              <span class="profile-user-icon">
+                <i class="fa-regular fa-user"></i>
+              </span>
+              <div class="profile-user-info">
+                <span class="profile-info-name">محسن حیدری</span>
+                <span class="profile-info-number">09365530956</span>
+              </div>
+            </div>
+            <span class="profile-edit"
+              ><i class="fa-regular fa-pen-to-square"></i
+            ></span>
+          </div>
+          <div class="account-links">
+            <div class="link link-my-order link-active">
+              <span><i class="fa-regular fa-house"></i></span>
+              <span>سفارش های من</span>
+            </div>
+            <div class="link link-user-info">
+              <span><i class="fa-regular fa-user"></i></span>اطلاعات حساب
+              کاربری<span></span>
+            </div>
+            <div class="link link-massage">
+              <div class="link-massage-text">
+                <span><i class="fa-regular fa-bell"></i> </span
+                ><span>پیام ها</span>
+              </div>
+              <span class="link-massage-num">3</span>
+            </div>
+            <div class="link link-comment">
+              <span><i class="fa-regular fa-comment"></i></span
+              ><span>نظرات من</span>
+            </div>
+            <div class="link link-logout">
+              <span><i class="fa-solid fa-arrow-right-from-bracket"></i></span
+              ><span>خروج</span>
+            </div>
+          </div>
+        </div>
+        <div class="dashboard-order" style="padding: 0rem 2rem">
+          <div class="order-info-title">
+            <span><i class="fa-solid fa-arrow-right"></i></span>
+            <span>سفارش های من</span>
+          </div>
+          <div class="order-info container">
+            <div class="order-info-box order-processing box-active">
+              <div class="icon">
+                <i
+                  class="fa-regular fa-clock"
+                  style="color: #2e7af1; font-size: 1.5rem"
+                ></i>
+              </div>
+              <div class="doc">
+                <p class="doc-title">در حال پردازش</p>
+                <span>5 سفارش</span>
+              </div>
+            </div>
+            <div class="order-info-box order-delivered">
+              <div class="icon">
+                <i
+                  class="fa-regular fa-circle-check"
+                  style="color: #0caf3a; font-size: 1.5rem"
+                ></i>
+              </div>
+              <div class="doc">
+                <p class="doc-title">تحویل شده</p>
+                <span>4 سفارش</span>
+              </div>
+            </div>
+            <div class="order-info-box order-returns">
+              <div class="icon">
+                <i
+                  class="fa-solid fa-arrow-rotate-left"
+                  style="color: #14151b; font-size: 1.5rem"
+                ></i>
+              </div>
+              <div class="doc">
+                <p class="doc-title">مرجوعی</p>
+                <span>2 سفارش</span>
+              </div>
+            </div>
+            <div class="order-info-box order-canceled">
+              <div class="icon">
+                <i
+                  class="fa-regular fa-circle-xmark"
+                  style="color: #ed4545; font-size: 1.5rem"
+                ></i>
+              </div>
+              <div class="doc">
+                <p class="doc-title">لغو شده</p>
+                <span>3 سفارش</span>
+              </div>
+            </div>
+          </div>
+          <div class="order-product">
+            <div class="order-product-primary">
+              <div class="product-badge">
+                <span class="product-badge-icon"
+                  ><i
+                    class="fa-regular fa-clock"
+                    style="color: #2e7af1; font-size: 1.5rem"
+                  ></i
+                ></span>
+                <span class="product-badge-text">در حال پردازش</span>
+              </div>
+              <div class="product-info">
+                <div class="product-info-date">
+                  <span
+                    >تاریخ تحویل سفارش :
+                    <span class="date-num">1403/07/03</span></span
+                  >
+                  <span>کد سفارش : <span class="code-num">2165449</span></span>
+                </div>
+                <div class="product-info-price">
+                  <span class="price-num">1,550,000 </span> تومان
+                </div>
+              </div>
+              <div class="product-types">
+                <div class="product-types-main">
+                  <img
+                    class="pro-1"
+                    src="./Assets/IMG/product-1.png"
+                    alt="product-1"
+                  />
+                  <span class="number">1</span>
+                  <img
+                    class="pro-2 pro-translate"
+                    src="./Assets/IMG/product-2.png"
+                    alt="product-2"
+                  />
+                  <span class="number">1</span>
+                  <img
+                    class="pro-3 pro-translate"
+                    src="./Assets/IMG/product-3.png"
+                    alt="product-3"
+                  />
+                  <span class="number">3</span>
+                </div>
+                <div class="product-types-order">
+                  <span class="types-order-text" style="color: #cc312d"
+                    >جزيیات سفارش</span
+                  >
+                  <span class="types-order-icon"
+                    ><i
+                      class="fa-solid fa-arrow-left"
+                      style="color: #cc312d"
+                    ></i
+                  ></span>
+                </div>
+              </div>
+            </div>
+            <div class="order-product-secondary">
+              <div class="product-badge">
+                <span class="product-badge-icon"
+                  ><i
+                    class="fa-regular fa-clock"
+                    style="color: #2e7af1; font-size: 1.5rem"
+                  ></i
+                ></span>
+                <span class="product-badge-text">در حال پردازش</span>
+              </div>
+              <div class="product-info">
+                <div class="product-info-date">
+                  <span
+                    >تاریخ تحویل سفارش :
+                    <span class="date-num">1403/07/03</span></span
+                  >
+                  <span>کد سفارش : <span class="code-num">2165449</span></span>
+                </div>
+                <div class="product-info-price">
+                  <span class="price-num">1,550,000 </span> تومان
+                </div>
+              </div>
+              <div class="product-types">
+                <div class="product-types-main">
+                  <img
+                    class="pro-1"
+                    src="./Assets/IMG/product-1.png"
+                    alt="product-1"
+                  />
+                  <span class="number">1</span>
+                  <img
+                    class="pro-2 pro-translate"
+                    src="./Assets/IMG/product-2.png"
+                    alt="product-2"
+                  />
+                  <span class="number">1</span>
+                  <img
+                    class="pro-3 pro-translate"
+                    src="./Assets/IMG/product-3.png"
+                    alt="product-3"
+                  />
+                  <span class="number">3</span>
+                </div>
+                <div class="product-types-order">
+                  <span class="types-order-text" style="color: #cc312d"
+                    >جزيیات سفارش</span
+                  >
+                  <span class="types-order-icon"
+                    ><i
+                      class="fa-solid fa-arrow-left"
+                      style="color: #cc312d"
+                    ></i
+                  ></span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+@font-face {
+  font-family: iransans;
+  font-weight: 400;
+  src: url(../Assets/Fonts/./IRANSans.ttf);
+}
+@font-face {
+  font-family: iransans;
+  font-weight: 700;
+  src: url(../Assets/Fonts/IRANSans.ttf);
+}
+
+body{
+font-family: iransans;
+}
